@@ -1,6 +1,6 @@
 
 
-[README.md](https://github.com/user-attachments/files/37048232/README.md)
+
 # Fake News Detection
 
 A machine learning project that classifies news text as **fake** or **real**.
